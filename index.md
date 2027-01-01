@@ -27,6 +27,30 @@ title: "Long (Tony) Lian's Personal Website"
     </div>
 </header>
 
+<section id="projects">
+    <h2 class="section-heading">Projects</h2>
+    <div class="research-grid">
+        <article class="research">
+            {% include inkling.html %}
+            <h3><a href="https://thinkingmachines.ai/news/introducing-inkling/">Inkling Series</a></h3>
+            <p>I lead harness research for Inkling and Inkling-Small, training the models to use tools and complete tasks within agentic harnesses.</p>
+            <div class="publication-links">
+                <a href="https://thinkingmachines.ai/news/introducing-inkling/">Inkling</a>
+                <a href="https://thinkingmachines.ai/news/inkling-small/">Inkling-Small</a>
+            </div>
+        </article>
+        <article class="research">
+            {% include interaction.html %}
+            <h3><a href="https://thinkingmachines.ai/blog/interaction-models/">Interaction Models</a></h3>
+            <p>I contributed to the May 2026 research preview of TML-Interaction-Small, a model that responds to audio, video and text in real time.</p>
+            <div class="publication-links">
+                <a href="https://thinkingmachines.ai/blog/interaction-models/">Research preview</a>
+                <a href="https://x.com/thinkymachines/status/2053938903510565326">Announcement</a>
+            </div>
+        </article>
+    </div>
+</section>
+
 <section id="publications">
     <div class="section-heading">
         <div class="heading-title"><h2>Publications</h2><small>* Equal contribution</small></div>
@@ -41,7 +65,7 @@ title: "Long (Tony) Lian's Personal Website"
     {% endfor %}
 </section>
 
-<section id="projects">
+<section id="side-projects">
     <h2 class="section-heading">Side Projects</h2>
     <div class="projects-list">
         <div class="project-item">

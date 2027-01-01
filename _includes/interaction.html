@@ -1,0 +1,9 @@
+<svg class="project-art" viewBox="0 0 480 140" aria-hidden="true">
+    {% assign samples = "2 3 4 2 5 9 12 7 18 34 27 16 29 48 41 31 14 25 33 24 11 17 9 5 8 4 2 3 4 7 12 21 17 26 18 11 8 4 2 4 3 7 4 12 20 32 24 13 25 37 48 35 23 41 36 19 24 12 10 6 8 3 2 5 3 2 2" | split: " " %}
+    <g stroke="currentColor" stroke-linecap="round" stroke-width="3">
+        {% for sample in samples %}
+        {% assign x = forloop.index0 | times: 6.5 | plus: 25 %}
+        <path class="wave" style="animation-delay: -{{ forloop.index | modulo: 14 | times: 0.08 }}s" d="M{{ x }} {{ 70 | minus: sample }} V{{ 70 | plus: sample }}"/>
+        {% endfor %}
+    </g>
+</svg>

@@ -10,7 +10,7 @@ paper_url: 'https://threadweaver-parallel.github.io/assets/paper.pdf'
 project_page_url: 'https://threadweaver-parallel.github.io/'
 code_url: 'https://github.com/facebookresearch/threadweaver'
 bibtex_url: 'https://threadweaver-parallel.github.io/#citation'
-authors: '**Long Lian**, Sida Wang, Felix Juefei-Xu, Tsu-Jui Fu, Xiuyu Li, Adam Yala, Trevor Darrell, Alane Suhr, Yuandong Tian, Xi Victoria Lin'
+authors: '**Long Lian**, Sida Wang, Felix Juefei-Xu, Tsu-Jui Fu, Xiuyu Li, Adam Yala, Trevor Darrell, Alane Suhr, [Yuandong Tian](https://www.yuandong-tian.com/), [Xi Victoria Lin](https://victorialin.org/index.html)'
 citation:
 cover_image: 2025-11-30-ThreadWeaver.gif
 ---

@@ -1,0 +1,21 @@
+<svg class="project-art" viewBox="0 0 480 140" aria-hidden="true">
+    <g fill="none" stroke="currentColor">
+        {% for i in (0..14) %}
+        {% assign y = i | times: 8 | plus: 14 %}
+        <path opacity=".34" d="M24 70 C110 70 105 {{ y }} 174 {{ y }} S306 {{ 140 | minus: y }} 364 {{ 140 | minus: y }} Q410 {{ 140 | minus: y }} 456 70"/>
+        {% endfor %}
+        {% for y in (0..2) %}
+        {% assign h = y | times: 40 | plus: 30 %}
+        <path class="signal" stroke-width="2" pathLength="100" d="M24 70 C110 70 105 {{ h }} 174 {{ h }} S306 {{ 140 | minus: h }} 364 {{ 140 | minus: h }} Q410 {{ 140 | minus: h }} 456 70"/>
+        {% endfor %}
+    </g>
+    <g fill="currentColor">
+        {% for i in (0..7) %}
+        {% assign y = i | times: 16 | plus: 14 %}
+        <circle cx="174" cy="{{ y }}" r="3"/>
+        <circle cx="364" cy="{{ y }}" r="3"/>
+        {% endfor %}
+        <circle cx="24" cy="70" r="5"/>
+        <circle cx="456" cy="70" r="5"/>
+    </g>
+</svg>

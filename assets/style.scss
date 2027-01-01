@@ -106,16 +106,53 @@ section { margin-top: 3rem; }
 .heading-title, #filters { display: flex; align-items: baseline; gap: 1.25rem; }
 small, footer { color: $muted; font-size: .9375rem; }
 #filters {
-    button { color: $muted; position: relative; }
-    [aria-pressed=true] {
-        color: $blue;
-        &::after {
-            content: "";
-            position: absolute;
-            inset: auto 0 -.2rem;
-            height: 2px;
-            background: currentColor;
-        }
+    align-self: stretch;
+    align-items: stretch;
+    margin-bottom: calc(-.75rem - 1px);
+    button {
+        color: $muted;
+        padding-bottom: .75rem;
+        border-bottom: 2px solid transparent;
+        &:hover { color: $blue; text-decoration: none; }
+    }
+    [aria-pressed=true] { color: $blue; border-color: currentColor; }
+}
+
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 2rem;
+    margin-top: 1.5rem;
+}
+.research {
+    display: flex;
+    flex-direction: column;
+    p { margin: .4rem 0; color: $muted; font-size: 1rem; }
+    .publication-links { margin-top: auto; }
+}
+.project-art {
+    display: block;
+    width: 100%;
+    margin-bottom: 1rem;
+    background: linear-gradient(115deg, #f1f7fc, #e6f1fc);
+    color: $blue;
+    border-radius: .5rem;
+}
+@keyframes transmit {
+    from { stroke-dashoffset: 12; }
+    to { stroke-dashoffset: -100; }
+}
+@keyframes speak {
+    50% { transform: scaleY(.45); opacity: .5; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .signal {
+        stroke-dasharray: 12 100;
+        animation: transmit 2.4s linear 2;
+    }
+    .wave {
+        transform-origin: center;
+        animation: speak 1.2s ease-in-out 4;
     }
 }
 .publication-item { padding: 1.65rem 0; border-bottom: 1px solid $rule; }
@@ -172,6 +209,7 @@ footer { margin: 3rem 0; padding-top: 1.5rem; border-top: 1px solid $rule; }
     h2 { font-size: 1.6rem; }
     h3 { font-size: 1.25rem; }
     #filters { gap: .9rem; }
+    .research-grid { grid-template-columns: 1fr; }
     .heading-title { display: block; }
     small { display: block; font-size: .875rem; margin-top: .25rem; }
     .publication-item, .projects-list, .project-item { display: block; }
