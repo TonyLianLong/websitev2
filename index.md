@@ -53,7 +53,8 @@ title: "Long (Tony) Lian's Personal Website"
 
 <section id="publications">
     <div class="section-heading">
-        <div class="heading-title"><h2>Publications</h2><small>* Equal contribution</small></div>
+        <h2>Academic Publications</h2>
+        <small>* Equal contribution</small>
         <div id="filters" role="group" aria-label="Filter publications" hidden>
             <button type="button" data-filter="selected" aria-pressed="true">Selected</button>
             <button type="button" data-filter="all" aria-pressed="false">All</button>
