@@ -65,6 +65,14 @@ title: "Long (Tony) Lian's Personal Website"
     {% endfor %}
 </section>
 
+<dialog id="image-viewer" aria-label="Publication image">
+    <form method="dialog">
+        <button type="button" aria-pressed="false">Zoom in</button>
+        <button autofocus>Close</button>
+    </form>
+    <div class="image-scroll"><img alt=""></div>
+</dialog>
+
 <details id="side-projects">
     <summary>Previous Side Projects</summary>
     <div class="projects-list">

@@ -26,3 +26,49 @@ for (const button of document.querySelectorAll('.publication-links button')) {
         button.setAttribute('aria-expanded', !excerpt.hidden);
     });
 }
+
+const viewer = document.querySelector('#image-viewer');
+if (viewer && typeof viewer.showModal === 'function') {
+    const image = viewer.querySelector('img');
+    const scroller = viewer.querySelector('.image-scroll');
+    const zoom = viewer.querySelector('button[type="button"]');
+
+    let opener;
+    let originalTop;
+
+    function setZoom(active, x = 0.5, y = 0.5) {
+        viewer.classList.toggle('zoomed', active);
+        zoom.setAttribute('aria-pressed', active);
+        zoom.textContent = active ? 'Fit image' : 'Zoom in';
+        scroller.scrollLeft = x * image.width - scroller.clientWidth / 2;
+        scroller.scrollTop = y * image.height - scroller.clientHeight / 2;
+    }
+
+    for (const link of document.querySelectorAll('.cover-image')) {
+        link.setAttribute('aria-haspopup', 'dialog');
+        link.addEventListener('click', event => {
+            if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+            event.preventDefault();
+            opener = link;
+            originalTop = link.getBoundingClientRect().top;
+            image.src = link.href;
+            image.alt = link.closest('article').querySelector('h3').textContent;
+            viewer.showModal();
+        });
+    }
+    zoom.addEventListener('click', () => setZoom(!viewer.classList.contains('zoomed')));
+    image.addEventListener('click', event => {
+        setZoom(!viewer.classList.contains('zoomed'), event.offsetX / image.width, event.offsetY / image.height);
+    });
+    viewer.addEventListener('click', event => {
+        if (event.target === viewer) viewer.close();
+    });
+    viewer.addEventListener('close', () => {
+        setZoom(false);
+        image.removeAttribute('src');
+        // Preserve the reading position even if the viewport resized while open.
+        const rect = opener.getBoundingClientRect();
+        const target = Math.min(originalTop, window.innerHeight - Math.min(rect.height, 100));
+        window.scrollBy(0, rect.top - target);
+    });
+}

@@ -199,28 +199,20 @@ footer { margin: 1.5rem 0 3rem; padding-top: 1.5rem; border-top: 1px solid $rule
     h2 { font-size: 1.6rem; }
     h3 { font-size: 1.25rem; }
     #filters { gap: .9rem; }
-    .research, .publication-item {
+    .research {
         grid-template-columns: minmax(0, 1fr) 32%;
         column-gap: 4%;
-    }
-    .research {
         padding: 1rem 0;
         .publication-links { margin-top: .25rem; }
         .publication-links a { padding: .25rem 0; }
     }
     .heading-title { display: block; }
     small { display: block; font-size: .875rem; margin-top: .25rem; }
-    .publication-item {
-        padding: 1.25rem 0;
-        .paper { display: contents; }
-        .paper > * { grid-column: 1 / -1; }
-        h3 { font-size: 1.125rem; line-height: 1.25; }
-        .cover-image + .paper h3 { grid-area: 1 / 1; align-self: center; }
-        .authors { margin-top: .7rem; }
-    }
+    .publication-item { display: block; padding: 1.5rem 0; }
     .cover-image {
-        align-self: center;
-        img { height: auto; max-height: 7rem; }
+        display: block;
+        margin-bottom: 1rem;
+        img { height: auto; max-height: clamp(8rem, 55vh, 22rem); }
     }
     .projects-list, .project-item { display: block; }
     .project-item { margin-bottom: 1.6rem; }
@@ -231,4 +223,38 @@ footer { margin: 1.5rem 0 3rem; padding-top: 1.5rem; border-top: 1px solid $rule
     .social-links { gap: .6rem; }
     .social-links a { min-height: 2.75rem; min-width: 2.4rem; font-size: 1.3rem; }
     .social-links span { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+}
+
+.cover-image { cursor: zoom-in; }
+html:has(#image-viewer[open]) { overflow: hidden; }
+#image-viewer {
+    border: 0;
+    padding: 0;
+    width: 96vw;
+    max-width: 96vw;
+    max-height: 96vh;
+    max-height: 96dvh;
+    border-radius: .5rem;
+    &::backdrop { background: rgba(12, 25, 40, .8); }
+    form {
+        display: flex;
+        justify-content: space-between;
+        font-size: 1rem;
+        font-weight: 600;
+    }
+    button { padding: .75rem 1rem; line-height: 1.25; }
+    .image-scroll {
+        overflow: auto;
+        max-height: calc(96vh - 2.75rem);
+        max-height: calc(96dvh - 2.75rem);
+        overscroll-behavior: contain;
+    }
+    img {
+        display: block;
+        width: 100%;
+        max-height: inherit;
+        object-fit: contain;
+        cursor: zoom-in;
+    }
+    &.zoomed img { width: 250%; max-height: none; cursor: zoom-out; }
 }
