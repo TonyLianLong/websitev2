@@ -12,17 +12,17 @@
         </div>
         {% endif %}
         <div class="publication-links">
-            {% if publication.paper_url %}<a href="{{publication.paper_url}}"><i class="fas fa-file-alt"></i> Paper</a>{% endif %}
-            {% if publication.blog_url %}<a href="{{publication.blog_url}}"><i class="fas fa-blog"></i> Blog</a>{% endif %}
-            {% if publication.project_page_url %}<a href="{{publication.project_page_url}}"><i class="fas fa-project-diagram"></i> Project</a>{% endif %}
-            {% if publication.demo_url %}<a href="{{publication.demo_url}}"><i class="fas fa-play-circle"></i> Demo</a>{% endif %}
-            {% if publication.video_url %}<a href="{{publication.video_url}}"><i class="fas fa-video"></i> Video</a>{% endif %}
-            {% if publication.demo_video_url %}<a href="{{publication.demo_video_url}}"><i class="fas fa-film"></i> Demo Video</a>{% endif %}
-            {% if publication.code_url %}<a href="{{publication.code_url}}"><i class="fas fa-code"></i> Code</a>{% endif %}
-            {% if publication.poster %}<a href="{{'/assets/posters/' | append: publication.poster | relative_url }}"><i class="fas fa-file-image"></i> Poster</a>{% endif %}
-            {% if publication.bibtex_url %}<a href="{{publication.bibtex_url}}"><i class="fas fa-quote-right"></i> BibTeX</a>{% endif %}
+            {% if publication.paper_url %}<a href="{{publication.paper_url}}">Paper</a>{% endif %}
+            {% if publication.blog_url %}<a href="{{publication.blog_url}}">Blog</a>{% endif %}
+            {% if publication.project_page_url %}<a href="{{publication.project_page_url}}">Project</a>{% endif %}
+            {% if publication.demo_url %}<a href="{{publication.demo_url}}">Demo</a>{% endif %}
+            {% if publication.video_url %}<a href="{{publication.video_url}}">Video</a>{% endif %}
+            {% if publication.demo_video_url %}<a href="{{publication.demo_video_url}}">Demo Video</a>{% endif %}
+            {% if publication.code_url %}<a href="{{publication.code_url}}">Code</a>{% endif %}
+            {% if publication.poster %}<a href="{{'/assets/posters/' | append: publication.poster | relative_url }}">Poster</a>{% endif %}
+            {% if publication.bibtex_url %}<a href="{{publication.bibtex_url}}">BibTeX</a>{% endif %}
             {% if publication.excerpt %}
-            <button type="button" aria-expanded="false" aria-controls="excerpt-{{ forloop.index }}" hidden><i class="fas fa-chevron-down"></i> TL;DR</button>
+            <button type="button" aria-expanded="false" aria-controls="excerpt-{{ forloop.index }}" hidden>TL;DR</button>
             {% endif %}
         </div>
         {% if publication.excerpt %}

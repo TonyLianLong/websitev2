@@ -15,7 +15,7 @@
     <title>{{ page.title }}</title>
     
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <link rel="stylesheet" href="{{ '/assets/cmun-serif/cmun-serif.css' | relative_url }}">
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="{{ '/assets/source-serif/source-serif-4-latin-standard-normal.woff2' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
     <link rel="icon" href="{{ '/favicon.ico' | relative_url }}">
     <script defer src="{{ '/assets/publications.js' | relative_url }}"></script>
@@ -24,7 +24,7 @@
     <main>{{ content }}</main>
     <footer>
       <a href="https://github.com/TonyLianLong/websitev2">Source code</a> ·
-      Built with <a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://checkmyworking.com/cm-web-fonts/">Computer Modern</a>.
+      Built with <a href="https://jekyllrb.com/">Jekyll</a> and <a href="https://github.com/adobe-fonts/source-serif">Source Serif 4</a>.
       Design inspired by <a href="https://github.com/HaozhiQi/haozhiqi.github.io/">Haozhi Qi</a> and <a href="https://github.com/jonbarron/website">Jon Barron</a>.
     </footer>
   </body>
