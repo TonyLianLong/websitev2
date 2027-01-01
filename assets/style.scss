@@ -103,9 +103,15 @@ section { margin-top: 3rem; }
     border-bottom: 1px solid $rule;
     padding-bottom: .75rem;
 }
-.heading-title, #filters { display: flex; align-items: baseline; gap: 1.25rem; }
+#publications .section-heading {
+    flex-wrap: wrap;
+    gap: .5rem 1.25rem;
+    small { margin-right: auto; }
+}
 small, footer { color: $muted; font-size: .9375rem; }
 #filters {
+    display: flex;
+    gap: 1.25rem;
     align-self: stretch;
     align-items: stretch;
     margin-bottom: calc(-.75rem - 1px);
@@ -206,8 +212,7 @@ footer { margin: 1.5rem 0 3rem; padding-top: 1.5rem; border-top: 1px solid $rule
         .publication-links { margin-top: .25rem; }
         .publication-links a { padding: .25rem 0; }
     }
-    .heading-title { display: block; }
-    small { display: block; font-size: .875rem; margin-top: .25rem; }
+    small { font-size: .875rem; }
     .publication-item { display: block; padding: 1.5rem 0; }
     .cover-image {
         display: block;
@@ -218,6 +223,12 @@ footer { margin: 1.5rem 0 3rem; padding-top: 1.5rem; border-top: 1px solid $rule
     .project-item { margin-bottom: 1.6rem; }
     .publication-links { column-gap: clamp(.65rem, 3vw, 1rem); font-size: .9375rem; }
     .publication-links a, .publication-links button { padding: .5rem 0; }
+}
+@media (max-width: 40rem) {
+    #publications .section-heading {
+        column-gap: .75rem;
+        h2 { flex-basis: 100%; }
+    }
 }
 @media (max-width: 570px) {
     .social-links { gap: .6rem; }
