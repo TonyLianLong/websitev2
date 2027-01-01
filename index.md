@@ -45,7 +45,7 @@ title: "Long (Tony) Lian's Personal Website"
             <p>I contributed to the May 2026 research preview of TML-Interaction-Small, a model that responds to audio, video and text in real time.</p>
             <div class="publication-links">
                 <a href="https://thinkingmachines.ai/blog/interaction-models/">Research preview</a>
-                <a href="https://x.com/thinkymachines/status/2053938903510565326">Announcement</a>
+                <a class="demo-link" href="https://x.com/thinkymachines/status/2053938903510565326">Demo on X</a>
             </div>
         </article>
     </div>
@@ -65,8 +65,8 @@ title: "Long (Tony) Lian's Personal Website"
     {% endfor %}
 </section>
 
-<section id="side-projects">
-    <h2 class="section-heading">Side Projects</h2>
+<details id="side-projects">
+    <summary>Previous Side Projects</summary>
     <div class="projects-list">
         <div class="project-item">
             <h3 class="project-title">Stable Diffusion XL Demo WebUI</h3>
@@ -92,4 +92,4 @@ title: "Long (Tony) Lian's Personal Website"
             </div>
         </div>
     </div>
-</section>
+</details>

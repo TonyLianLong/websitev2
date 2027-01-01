@@ -118,6 +118,11 @@ small, footer { color: $muted; font-size: .9375rem; }
     [aria-pressed=true] { color: $blue; border-color: currentColor; }
 }
 
+.research .demo-link { color: $muted; font-size: .9375rem; }
+#side-projects {
+    margin: 1.5rem 0;
+    summary { color: $muted; font-weight: 500; }
+}
 .research-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -192,7 +197,7 @@ small, footer { color: $muted; font-size: .9375rem; }
     margin-top: 1.65rem;
 }
 .project-item { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
-footer { margin: 3rem 0; padding-top: 1.5rem; border-top: 1px solid $rule; }
+footer { margin: 1.5rem 0 3rem; padding-top: 1.5rem; border-top: 1px solid $rule; }
 
 @media (min-width: 571px) and (max-width: 880px) {
     .social-links { font-size: .9375rem; column-gap: .75rem; }
