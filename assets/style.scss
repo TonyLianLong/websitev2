@@ -1,9 +1,9 @@
 ---
 ---
-$ink: #152939;
-$accent: #00665c;
-$muted: #51616b;
-$rule: #dae3e3;
+$ink: #2c3e50;
+$accent: #3498db;
+$muted: #555;
+$rule: #e9ecef;
 $sans: system-ui, sans-serif;
 
 * { box-sizing: border-box; }
@@ -13,11 +13,11 @@ body {
     max-width: 72rem;
     padding: 0 clamp(1.25rem, 5vw, 4rem);
     font: 1.125rem/1.55 "Computer Modern Serif", Georgia, serif;
-    color: $ink;
+    color: #333;
     overflow-wrap: anywhere;
 }
 h1, h2, h3, p { margin: 0; }
-h1, h2, h3 { line-height: 1.14; text-wrap: balance; }
+h1, h2, h3 { color: $ink; line-height: 1.14; text-wrap: balance; }
 h1 { font-size: clamp(2.5rem, 5vw, 3.7rem); letter-spacing: -.045em; }
 h2 { font-size: 2.1rem; letter-spacing: -.03em; }
 h3 { font-size: 1.43rem; letter-spacing: -.015em; }
@@ -47,7 +47,7 @@ header {
     margin-top: .6rem;
 }
 .role { margin: .6rem 0 1.3rem; font: 500 1.04rem/1.5 $sans; }
-.intro a, .project-item p a { text-decoration: underline; text-decoration-color: #99c5bd; }
+.intro a, .project-item p a { text-decoration: underline; text-decoration-color: #b3d8f2; }
 .intro a:hover, .project-item p a:hover { text-decoration-color: currentColor; }
 details { margin: .85rem 0 1.2rem; }
 summary { width: fit-content; font: 500 .92rem/1.6 $sans; }
@@ -76,10 +76,10 @@ section { margin-top: 3.5rem; }
     display: flex;
     padding: .2rem;
     border-radius: 2rem;
-    background: #eff4f3;
+    background: #f0f5fa;
     font: 550 .9rem/1.5 $sans;
     button { padding: .35rem 1rem; border-radius: inherit; }
-    [aria-pressed=true] { background: $accent; color: white; }
+    [aria-pressed=true] { background: darken($accent, 13%); color: white; }
 }
 small { display: block; color: $muted; margin-top: .7rem; font: .875rem $sans; }
 .publication-item {
@@ -102,8 +102,8 @@ strong { color: $ink; }
     p { display: inline; }
     span {
         display: inline-block;
-        background: #e1f3eb;
-        color: #095a45;
+        background: #eaf4fc;
+        color: #245b85;
         font: 650 .875rem/1.6 $sans;
         padding: 0 .55rem;
         border-radius: .3rem;
