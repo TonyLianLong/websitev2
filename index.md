@@ -31,7 +31,9 @@ title: "Long (Tony) Lian's Personal Website"
     <h2 class="section-heading">Projects</h2>
     <div class="research-grid">
         <article class="research">
-            {% include inkling.html %}
+            <a class="project-art" href="https://thinkingmachines.ai/news/introducing-inkling/">
+                <img src="{{ '/assets/cover_images/inkling.png' | relative_url }}" alt="Introducing Inkling">
+            </a>
             <h3><a href="https://thinkingmachines.ai/news/introducing-inkling/">Inkling series</a></h3>
             <div class="publication-links">
                 <a href="https://thinkingmachines.ai/news/introducing-inkling/">Inkling</a>
@@ -39,7 +41,9 @@ title: "Long (Tony) Lian's Personal Website"
             </div>
         </article>
         <article class="research">
-            {% include interaction.html %}
+            <a class="project-art" href="https://x.com/thinkymachines/status/2053938903510565326">
+                <img src="{{ '/assets/cover_images/interaction.jpg' | relative_url }}" alt="Watch the Interaction Models demo on X">
+            </a>
             <h3><a href="https://thinkingmachines.ai/blog/interaction-models/">Interaction Models</a></h3>
             <div class="publication-links">
                 <a href="https://thinkingmachines.ai/blog/interaction-models/">Research preview</a>

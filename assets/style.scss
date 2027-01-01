@@ -132,27 +132,13 @@ small, footer { color: $muted; font-size: .9375rem; }
 .research .publication-links { margin-top: .2rem; }
 .project-art {
     display: block;
-    width: 100%;
     margin-bottom: 1rem;
-    background: linear-gradient(115deg, #f1f7fc, #e6f1fc);
-    color: $blue;
-    border-radius: .5rem;
-}
-@keyframes transmit {
-    from { stroke-dashoffset: 12; }
-    to { stroke-dashoffset: -100; }
-}
-@keyframes speak {
-    50% { transform: scaleY(.45); opacity: .5; }
-}
-@media (prefers-reduced-motion: no-preference) {
-    .signal {
-        stroke-dasharray: 12 100;
-        animation: transmit 2.4s linear 2;
-    }
-    .wave {
-        transform-origin: center;
-        animation: speak 1.2s ease-in-out 4;
+    img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        border-radius: .5rem;
     }
 }
 .publication-item { padding: 1.65rem 0; border-bottom: 1px solid $rule; }
