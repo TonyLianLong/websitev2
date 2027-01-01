@@ -118,7 +118,7 @@ small, footer { color: $muted; font-size: .9375rem; }
     [aria-pressed=true] { color: $blue; border-color: currentColor; }
 }
 
-.research .demo-link { color: $muted; font-size: .9375rem; }
+.research .demo-link { font-size: .9375rem; }
 #side-projects {
     margin: 1.5rem 0;
     summary { color: $muted; font-weight: 500; }
