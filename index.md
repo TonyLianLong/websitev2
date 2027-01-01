@@ -29,28 +29,26 @@ title: "Long (Tony) Lian's Personal Website"
 
 <section id="projects">
     <h2 class="section-heading">Projects</h2>
-    <div class="research-grid">
-        <article class="research">
-            <a class="project-art" href="https://thinkingmachines.ai/news/introducing-inkling/">
-                <img src="{{ '/assets/cover_images/inkling.png' | relative_url }}" alt="Introducing Inkling">
-            </a>
-            <h3><a href="https://thinkingmachines.ai/news/introducing-inkling/">Inkling series</a></h3>
-            <div class="publication-links">
-                <a href="https://thinkingmachines.ai/news/introducing-inkling/">Inkling</a>
-                <a href="https://thinkingmachines.ai/news/inkling-2-small/">Inkling 2 Small</a>
-            </div>
-        </article>
-        <article class="research">
-            <a class="project-art" href="https://x.com/thinkymachines/status/2053938903510565326">
-                <img src="{{ '/assets/cover_images/interaction.jpg' | relative_url }}" alt="Watch the Interaction Models demo on X">
-            </a>
-            <h3><a href="https://thinkingmachines.ai/blog/interaction-models/">Interaction Models</a></h3>
-            <div class="publication-links">
-                <a href="https://thinkingmachines.ai/blog/interaction-models/">Research preview</a>
-                <a class="demo-link" href="https://x.com/thinkymachines/status/2053938903510565326">Demo on X</a>
-            </div>
-        </article>
-    </div>
+    <article class="research">
+        <a class="project-art" href="https://thinkingmachines.ai/news/introducing-inkling/">
+            <img src="{{ '/assets/cover_images/inkling.png' | relative_url }}" alt="Introducing Inkling">
+        </a>
+        <h3><a href="https://thinkingmachines.ai/news/introducing-inkling/">Inkling series</a></h3>
+        <div class="publication-links">
+            <a href="https://thinkingmachines.ai/news/introducing-inkling/">Inkling</a>
+            <a href="https://thinkingmachines.ai/news/inkling-2-small/">Inkling 2 Small</a>
+        </div>
+    </article>
+    <article class="research">
+        <a class="project-art" href="https://x.com/thinkymachines/status/2053938903510565326">
+            <img src="{{ '/assets/cover_images/interaction.jpg' | relative_url }}" alt="Watch the Interaction Models demo on X">
+        </a>
+        <h3><a href="https://thinkingmachines.ai/blog/interaction-models/">Interaction Models</a></h3>
+        <div class="publication-links">
+            <a href="https://thinkingmachines.ai/blog/interaction-models/">Research preview</a>
+            <a class="demo-link" href="https://x.com/thinkymachines/status/2053938903510565326">Demo on X</a>
+        </div>
+    </article>
 </section>
 
 <section id="publications">

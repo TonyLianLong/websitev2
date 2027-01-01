@@ -42,7 +42,7 @@ a, button, summary {
 }
 button { border: 0; background: none; padding: 0; font: inherit; }
 
-header, .publication-item {
+header, .research, .publication-item {
     display: grid;
     grid-template-columns: minmax(0, 1fr) 26%;
     column-gap: 5%;
@@ -123,16 +123,16 @@ small, footer { color: $muted; font-size: .9375rem; }
     margin: 1.5rem 0;
     summary { color: $muted; font-weight: 500; }
 }
-.research-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.5rem 2rem;
-    margin-top: 1.5rem;
+.research {
+    padding: 1.25rem 0;
+    border-bottom: 1px solid $rule;
+    h3 { align-self: end; }
+    .publication-links { align-self: start; }
+    .publication-links a { white-space: nowrap; }
 }
-.research .publication-links { margin-top: .2rem; }
 .project-art {
-    display: block;
-    margin-bottom: 1rem;
+    grid-area: 1 / 2 / 3 / 3;
+    align-self: center;
     img {
         display: block;
         width: 100%;
@@ -146,9 +146,13 @@ small, footer { color: $muted; font-size: .9375rem; }
 .cover-image {
     grid-area: 1 / 2;
     width: 100%;
-    height: 11rem;
-    object-fit: contain;
     align-self: start;
+    img {
+        display: block;
+        width: 100%;
+        height: 11rem;
+        object-fit: contain;
+    }
 }
 .authors, .venue, .project-item p, .excerpt {
     font-size: 1rem;
@@ -195,11 +199,30 @@ footer { margin: 1.5rem 0 3rem; padding-top: 1.5rem; border-top: 1px solid $rule
     h2 { font-size: 1.6rem; }
     h3 { font-size: 1.25rem; }
     #filters { gap: .9rem; }
-    .research-grid { grid-template-columns: 1fr; }
+    .research, .publication-item {
+        grid-template-columns: minmax(0, 1fr) 32%;
+        column-gap: 4%;
+    }
+    .research {
+        padding: 1rem 0;
+        .publication-links { margin-top: .25rem; }
+        .publication-links a { padding: .25rem 0; }
+    }
     .heading-title { display: block; }
     small { display: block; font-size: .875rem; margin-top: .25rem; }
-    .publication-item, .projects-list, .project-item { display: block; }
-    .cover-image { display: none; }
+    .publication-item {
+        padding: 1.25rem 0;
+        .paper { display: contents; }
+        .paper > * { grid-column: 1 / -1; }
+        h3 { font-size: 1.125rem; line-height: 1.25; }
+        .cover-image + .paper h3 { grid-area: 1 / 1; align-self: center; }
+        .authors { margin-top: .7rem; }
+    }
+    .cover-image {
+        align-self: center;
+        img { height: auto; max-height: 7rem; }
+    }
+    .projects-list, .project-item { display: block; }
     .project-item { margin-bottom: 1.6rem; }
     .publication-links { column-gap: clamp(.65rem, 3vw, 1rem); font-size: .9375rem; }
     .publication-links a, .publication-links button { padding: .5rem 0; }

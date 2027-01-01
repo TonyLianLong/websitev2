@@ -1,6 +1,9 @@
 <article class="publication-item{% if publication.selected %} selected{% endif %}">
     {% if publication.cover_image %}
-    <img class="cover-image" loading="lazy" src="{{ '/assets/cover_images/' | append: publication.cover_image | relative_url }}" alt="">
+    {% assign cover = '/assets/cover_images/' | append: publication.cover_image | relative_url %}
+    <a class="cover-image" href="{{ cover }}" aria-label="View full image for {{ publication.title | xml_escape }}">
+        <img loading="lazy" src="{{ cover }}" alt="">
+    </a>
     {% endif %}
     <div class="paper">
         <h3><a href="{{ publication.paper_url }}">{{ publication.title }}</a></h3>
