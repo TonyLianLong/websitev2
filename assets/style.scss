@@ -129,12 +129,7 @@ small, footer { color: $muted; font-size: .9375rem; }
     gap: 1.5rem 2rem;
     margin-top: 1.5rem;
 }
-.research {
-    display: flex;
-    flex-direction: column;
-    p { margin: .4rem 0; color: $muted; font-size: 1rem; }
-    .publication-links { margin-top: auto; }
-}
+.research .publication-links { margin-top: .2rem; }
 .project-art {
     display: block;
     width: 100%;

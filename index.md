@@ -33,7 +33,6 @@ title: "Long (Tony) Lian's Personal Website"
         <article class="research">
             {% include inkling.html %}
             <h3><a href="https://thinkingmachines.ai/news/introducing-inkling/">Inkling Series</a></h3>
-            <p>I lead harness research for Inkling and Inkling-Small, training the models to use tools and complete tasks within agentic harnesses.</p>
             <div class="publication-links">
                 <a href="https://thinkingmachines.ai/news/introducing-inkling/">Inkling</a>
                 <a href="https://thinkingmachines.ai/news/inkling-small/">Inkling-Small</a>
@@ -42,7 +41,6 @@ title: "Long (Tony) Lian's Personal Website"
         <article class="research">
             {% include interaction.html %}
             <h3><a href="https://thinkingmachines.ai/blog/interaction-models/">Interaction Models</a></h3>
-            <p>I contributed to the May 2026 research preview of TML-Interaction-Small, a model that responds to audio, video and text in real time.</p>
             <div class="publication-links">
                 <a href="https://thinkingmachines.ai/blog/interaction-models/">Research preview</a>
                 <a class="demo-link" href="https://x.com/thinkymachines/status/2053938903510565326">Demo on X</a>
