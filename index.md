@@ -32,10 +32,10 @@ title: "Long (Tony) Lian's Personal Website"
     <div class="research-grid">
         <article class="research">
             {% include inkling.html %}
-            <h3><a href="https://thinkingmachines.ai/news/introducing-inkling/">Inkling Series</a></h3>
+            <h3><a href="https://thinkingmachines.ai/news/introducing-inkling/">Inkling series</a></h3>
             <div class="publication-links">
                 <a href="https://thinkingmachines.ai/news/introducing-inkling/">Inkling</a>
-                <a href="https://thinkingmachines.ai/news/inkling-small/">Inkling-Small</a>
+                <a href="https://thinkingmachines.ai/news/inkling-2-small/">Inkling 2 Small</a>
             </div>
         </article>
         <article class="research">
